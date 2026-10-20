@@ -47,8 +47,9 @@ We expect a call for participant in Fall 2026, for a start date in the first sem
 
 The working group is proposed and animated by (in alphabetic order):
 
-* Rémi Bardenet (CRIStAL, Lille)
+* [Rémi Bardenet](https://rbardenet.github.io/) (CRIStAL, Lille)
+* [Arnaud Breloy](https://abreloy.github.io/) (CEDRIC, Paris)
 * [Julien Flamant](https://jflamant.github.io) (CRAN, Nancy)
-* Ammar Mian (LISTIC, Annecy)
-* Yassine Mhiri (LISTIC, Annecy)
+* [Yassine Mhiri](https://y-mhiri.github.io/) (LISTIC, Annecy)
+* [Ammar Mian](https://ammarmian.fr/) (LISTIC, Annecy)
 * [Barbara Pascal](https://bpascal-fr.github.io/) (LS2N, Nantes)
