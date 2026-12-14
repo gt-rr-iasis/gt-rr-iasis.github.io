@@ -2,28 +2,34 @@
 
 Website of the working group on reproducible research in signal and image processing (GdR IASIS, CNRS), published at <https://gt-rr-iasis.github.io>.
 
-Built with [Jekyll](https://jekyllrb.com/) from [academic-website-template](https://github.com/sbryngelson/academic-website-template) (MIT, see `LICENSE`).
+Built with [Quarto](https://quarto.org/).
 
 ## Editing content
 
 | What | Where |
 | --- | --- |
-| Home page text | `_pages/home.md` |
-| News (3 latest in the sidebar, all on `/allnews.html`) | `_data/news.yml` |
-| Site name, links, contact email, accent color | `_config.yml` |
+| Home page text | `index.qmd` |
+| News (the latest one under the home page header, all of them on `/allnews.html`) | `news.yml` |
+| Site name, navbar, footer, links, themes | `_quarto.yml` |
+| Styles (home page header, news dates, logo background in dark mode) | `styles.scss`, `styles-dark.scss` |
 | Images | `images/` |
 
-To add a page, create `_pages/<name>.md` with `layout: gridlay` and `permalink: /<name>/` in its front matter, then add `- name: <name>` under `nav_pages` in `_config.yml` to show it in the navbar.
+Each news item in `news.yml` needs a `title` and a `date` (`YYYY-MM-DD`).
+
+To add a page, create `<name>.qmd` with a `title` in its front matter, then add it under `website: navbar: left:` in `_quarto.yml` to show it in the navbar.
+
+## Pages with code
+
+Pages that run code use `freeze: auto` (set in `_quarto.yml`): their results are stored in `_freeze/` and only recomputed when the page changes. After adding or editing such a page, run `quarto render` locally and commit `_freeze/` together with the page. GitHub Actions does not run Python, so a page whose results are not in `_freeze/` makes the deployment fail.
 
 ## Local preview
 
-```bash
-bundle install
-bundle exec jekyll serve
-```
+Install [Quarto](https://quarto.org/docs/get-started/) (deployment uses version 1.8.25), then run:
 
-Then open <http://localhost:4000>.
+```bash
+quarto preview
+```
 
 ## Deployment
 
-Pushing to the `source` branch triggers `.github/workflows/deploy.yml`, which builds the site and publishes it with GitHub Pages.
+Pushing to the `source` branch triggers `.github/workflows/deploy.yml`, which renders the site with Quarto and publishes it with GitHub Pages.

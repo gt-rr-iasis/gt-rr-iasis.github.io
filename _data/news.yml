@@ -1,6 +1,0 @@
-# News items shown on the home page sidebar.
-# The 3 most recent are shown; all appear on /allnews.
-# Each entry needs: date, headline
-- date: 21 May, 2026
-  headline: "Website online! Stay tuned for updates."
-
