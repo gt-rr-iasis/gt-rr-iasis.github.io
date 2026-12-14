@@ -1,7 +1,11 @@
 tags
-_site/
-.jekyll-cache/
-.sass-cache/
 .DS_Store
-Gemfile.lock
 .worktrees/
+
+# Quarto build output and caches
+_site/
+/.quarto/
+**/*.quarto_ipynb
+
+# Do NOT ignore _freeze/: it stores the results of pages with code,
+# so that GitHub Actions can render the site without running Python.
