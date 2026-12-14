@@ -1,0 +1,4 @@
+# News items. The most recent one is shown under the home page header; all appear on /allnews.html.
+# Each entry needs: title, date (YYYY-MM-DD). Order in this file does not matter.
+- title: "Website online! Stay tuned for updates."
+  date: 2026-05-21

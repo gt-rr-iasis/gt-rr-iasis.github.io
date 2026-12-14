@@ -1,0 +1,42 @@
+project:
+  type: website
+  resources:
+    - robots.txt
+
+website:
+  title: "GT-RR-IASIS"
+  site-url: "https://gt-rr-iasis.github.io"
+  description: "Website of the working group on reproducible research - GdR IASIS"
+  favicon: favicon.svg
+  image: images/LOGO-GDR_IASIS_Print.png   # social-sharing preview
+  open-graph: true
+  twitter-card: true
+  back-to-top-navigation: true
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: allnews.qmd
+        text: News
+    right:
+      - icon: github
+        href: https://github.com/gt-rr-iasis/
+        aria-label: GitHub
+  page-footer:
+    left: "GT-RR-IASIS · Groupe de travail GdR IASIS, CNRS"
+    right:
+      - text: GdR IASIS
+        href: https://gdr-iasis.cnrs.fr/
+      - icon: github
+        href: https://github.com/gt-rr-iasis/
+        aria-label: GitHub
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles.scss]
+      dark: [darkly, styles.scss, styles-dark.scss]
+    respect-user-color-scheme: true   # follow the visitor's OS light/dark setting
+
+execute:
+  freeze: auto   # pages with code are only re-run when their source changes

@@ -1,0 +1,8 @@
+/*-- scss:rules --*/
+
+// The GdR logo has dark-blue text: give it a light background in dark mode
+.home-hero img {
+  background-color: #fff;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+}

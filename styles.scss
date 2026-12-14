@@ -1,0 +1,26 @@
+/*-- scss:rules --*/
+
+// Home page header (logo, title, subtitle)
+.home-hero {
+  text-align: center;
+  margin-bottom: 2rem;
+
+  h2 {
+    border-bottom: none;
+  }
+
+  // Hide the heading link icon, which would push the centered titles off-center
+  .anchorjs-link {
+    display: none;
+  }
+}
+
+// News items (news.ejs template)
+.news-item {
+  margin-bottom: 0.75rem;
+}
+
+.news-date {
+  font-size: 0.85em;
+  color: var(--bs-secondary-color);
+}

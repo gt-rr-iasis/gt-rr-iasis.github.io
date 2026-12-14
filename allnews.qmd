@@ -1,0 +1,8 @@
+---
+title: "News"
+listing:
+  contents: news.yml
+  template: news.ejs
+  sort: "date desc"
+  date-format: "D MMMM YYYY"
+---
