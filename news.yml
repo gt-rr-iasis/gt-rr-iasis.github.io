@@ -1,4 +1,8 @@
 # News items. The most recent one is shown under the home page header; all appear on /allnews.html.
 # Each entry needs: title, date (YYYY-MM-DD). Order in this file does not matter.
+# Optional: link (a page of the site, as .html, or a full URL): the title then links to it.
 - title: "Website online! Stay tuned for updates."
   date: 2026-05-21
+- title: "The call for participation 2027 is open! Register before 31 January 2027."
+  date: 2026-12-17
+  link: call.html

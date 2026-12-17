@@ -16,6 +16,8 @@ website:
     left:
       - href: index.qmd
         text: Home
+      - href: call.qmd
+        text: Call 2027
       - href: allnews.qmd
         text: News
     right:

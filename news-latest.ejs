@@ -1,3 +1,3 @@
 <% for (const item of items) { %>
-<p class="news-latest"><strong>Latest news</strong> (<%= item.date %>): <%= item.title %> · <a href="allnews.html">All news</a></p>
+<p class="news-latest"><strong>Latest news</strong> (<%= item.date %>): <% if (item.link) { %><a href="<%= item.link %>"><%= item.title %></a><% } else { %><%= item.title %><% } %> · <a href="allnews.html">All news</a></p>
 <% } %>

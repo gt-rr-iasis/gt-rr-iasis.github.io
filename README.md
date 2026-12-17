@@ -14,7 +14,7 @@ Built with [Quarto](https://quarto.org/).
 | Styles (home page header, news dates, logo background in dark mode) | `styles.scss`, `styles-dark.scss` |
 | Images | `images/` |
 
-Each news item in `news.yml` needs a `title` and a `date` (`YYYY-MM-DD`).
+Each news item in `news.yml` needs a `title` and a `date` (`YYYY-MM-DD`). An optional `link` (a page of the site as `.html`, or a full URL) makes the title a link.
 
 To add a page, create `<name>.qmd` with a `title` in its front matter, then add it under `website: navbar: left:` in `_quarto.yml` to show it in the navbar.
 

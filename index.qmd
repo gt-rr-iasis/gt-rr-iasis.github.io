@@ -22,6 +22,14 @@ Groupe de travail [GdR IASIS](https://gdr-iasis.cnrs.fr/), CNRS -- 2026-2028
 :::
 :::
 
+::: {.callout-important appearance="simple" icon=false}
+## Call for participation 2027: register before 31 January 2027
+
+Four in-person days in Paris (2 March, 16 March, 6 April and 15 June 2027). Free, about 30 places, priority to PhD students and early-career researchers.
+
+[Read the call](call.qmd){.btn .btn-secondary} [Register](https://events.listic.univ-smb.fr/gt-rr-iasis/gt-rr-candidatures/){.btn .btn-primary}
+:::
+
 ::: {.callout-note appearance="simple" icon=false}
 ## Goals
 
@@ -46,7 +54,7 @@ This initiative builds on the actions led by the [GdR IASIS](https://gdr-iasis.c
 
 ### Working Group Format and Organization
 
-We expect a call for participant in Fall 2026, for a start date in the first semester of 2027. The working group will articulate between **keynotes sessions** and **practical sessions**. Sessions are expected to be in-person, in Paris downtown. As a final product, the participants will be asked to make some of their personal work *reproducible*.
+The first edition takes place in 2027: four in-person days at the Cnam, Paris 3e (2 March, 16 March, 6 April and 15 June 2027). Each day combines **keynote talks** in the morning and a **practical session** in the afternoon. As a final product, the participants make some of their own work *reproducible*. See the [call for participation](call.qmd) for the program, the confirmed speakers and how to register.
 
 ### Animation
 

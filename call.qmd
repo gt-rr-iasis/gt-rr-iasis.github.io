@@ -1,0 +1,57 @@
+---
+title: "Call for participation 2027"
+description: "Four in-person days in Paris, March to June 2027. Free registration, before 31 January 2027."
+---
+
+::: {.callout-important appearance="simple" icon=false}
+**Registration is open until 31 January 2027.** It is free but mandatory, and limited to about 30 participants.
+
+[Register](https://events.listic.univ-smb.fr/gt-rr-iasis/gt-rr-candidatures/){.btn .btn-primary}
+:::
+
+We are pleased to announce the launch of the working group on reproducible research in signal and image processing. The working group brings the community together around reproducibility as it applies to signal and image processing, and presents the key concepts, tools and resources to put it into practice.
+
+Reproducibility is at the heart of the scientific method, but putting it into practice takes tools and habits that are not always easy to acquire. Generative AI tools also raise new questions: they make research code easier to write, including some reproducibility tasks (environments, tests, documentation), which makes it all the more important to check the results obtained and to keep a critical eye on how they are produced. The working group takes these developments into account, without favouring any particular tool.
+
+## Dates and venue
+
+Four Tuesdays, from 9:30 to 17:00:
+
+- 2 March 2027
+- 16 March 2027
+- 6 April 2027
+- 15 June 2027
+
+Venue: Conservatoire National des Arts et Métiers (Cnam), Paris 3e.
+
+## Format
+
+Each day combines invited talks in the morning and a hands-on session in the afternoon. Over the course of the working group, each participant will make part of their own work reproducible, for example a paper or a thesis chapter. Bring a laptop.
+
+## Program
+
+- What reproducibility means in signal and image processing, and why it matters
+- Essential tools: version control, managing dependencies and environments
+- Structuring and documenting research code
+- Checking your results: tests, continuous integration, regenerating a figure from a clean repository
+- Sharing and archiving code and data: [Zenodo](https://zenodo.org/), [Software Heritage](https://www.softwareheritage.org/), [Nakala](https://nakala.fr/), licences and citation
+- An introduction to open science
+
+## Confirmed speakers
+
+- Céline Acary-Robert (LJK, Grenoble)
+- Quentin Bammey (LTCI, Paris)
+- Ninon Burgos (ARAMIS, Paris)
+- Thomas Moreau (Inria, Saclay)
+- Julián Tachella (LPENSL, Lyon)
+- Nelle Varoquaux (TIMC, Grenoble)
+
+## Registration
+
+Registration is free but mandatory, through the [registration form](https://events.listic.univ-smb.fr/gt-rr-iasis/gt-rr-candidatures/), **before 31 January 2027**.
+
+The working group is limited to about 30 participants. PhD students and early-career researchers have priority, but the working group is open to everyone. By registering, participants commit to attending all the sessions of the working group and to following the [GdR code of conduct](assets/code-de-conduite.pdf).
+
+## Organizers
+
+Rémi Bardenet (CRIStAL, Lille), Arnaud Breloy (CEDRIC, Paris), Julien Flamant (CRAN, Nancy), Yassine Mhiri (LISTIC, Annecy), Ammar Mian (LISTIC, Annecy), Barbara Pascal (LS2N, Nantes). See the [home page](index.qmd#animation) for links to their websites.
